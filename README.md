@@ -62,6 +62,12 @@ flowchart TD
 - [Como um pedido anda](docs/como-funciona.md)
 - [Como remontar tudo](docs/remontar.md)
 
+## Autoria
+
+- **Projeto, decisões e direção:** [@emepedra](https://github.com/emepedra).
+- **Documentação deste repositório:** escrita pelo Claude, da Anthropic, a pedido de @emepedra.
+- **Código dos programas:** escrito com IAs, na maior parte pelo Claude.
+
 ## O que não está aqui
 
 - Código-fonte dos programas.
